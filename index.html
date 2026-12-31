@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; img-src data:; form-action 'none'; object-src 'none'; base-uri 'none'">
+<title>쉬운글 - 어려운 안내문을 쉬운 우리말로</title>
+<meta name="description" content="안내문에 섞인 어려운 한자어와 외래어를 찾아 조사와 어미까지 맞춰 쉬운 우리말로 고칩니다. 글은 브라우저 밖으로 나가지 않습니다.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231746a2'/%3E%3Cpath d='M8 11h16M8 17h16M8 23h9' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>쉬운글</h1>
+  <p>어려운 안내문을 누구나 읽을 수 있는 우리말로 고칩니다. 글은 이 브라우저 밖으로 나가지 않습니다.</p>
+</header>
+<main>
+  <section class="pane">
+    <div class="bar">
+      <h2><label for="in">원래 글</label></h2>
+      <button type="button" id="sample">예시</button>
+      <button type="button" id="clear">지우기</button>
+    </div>
+    <textarea id="in" spellcheck="false" placeholder="안내문을 붙여 넣으세요."></textarea>
+  </section>
+  <section class="pane">
+    <div class="bar">
+      <h2>고친 글</h2>
+      <button type="button" id="copy" class="primary">복사</button>
+    </div>
+    <div id="out" tabindex="0" role="region" aria-label="고친 글"></div>
+  </section>
+  <section class="found">
+    <div class="bar">
+      <h2>찾은 말</h2>
+      <p id="count" role="status"></p>
+    </div>
+    <ul id="list"></ul>
+    <div id="longbox" hidden>
+      <h2>나누면 좋을 긴 문장</h2>
+      <ol id="long"></ol>
+    </div>
+  </section>
+</main>
+<footer>
+  <p>낱말 근거: 국립국어원 『개정판 한눈에 알아보는 공공언어 바로 쓰기』. ‘쉬운글 제안’은 공식 순화어가 아닙니다. 내보내기 전에 뜻이 바뀌지 않았는지 확인해 주세요.</p>
+  <p><a href="https://github.com/ohhyeongeun/swiungeul">소스 코드와 낱말 제안 (GitHub, MIT)</a></p>
+</footer>
+<script src="terms.js"></script>
+<script src="swiungeul.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

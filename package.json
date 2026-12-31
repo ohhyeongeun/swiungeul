@@ -1,0 +1,15 @@
+{
+  "name": "swiungeul",
+  "version": "0.1.0",
+  "description": "어려운 안내문을 쉬운 우리말로. Plain-language checker for Korean public notices.",
+  "main": "swiungeul.js",
+  "bin": { "swiungeul": "cli.js" },
+  "files": ["cli.js", "swiungeul.js", "terms.js"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "git+https://github.com/ohhyeongeun/swiungeul.git" },
+  "homepage": "https://ohhyeongeun.github.io/swiungeul/",
+  "keywords": ["korean", "plain-language", "accessibility", "public-language", "linter", "쉬운말"],
+  "author": "ohhyeongeun",
+  "license": "MIT"
+}
